@@ -5,7 +5,7 @@
 **Focus:** backend development · systems programming · web applications  
 **Interests:** blockchain · cybersecurity
 
-> *When I don't understand it, I try building it.*
+*When I don't understand it, I try building it.*
 
 ## Featured projects
 
